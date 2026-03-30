@@ -1,0 +1,28 @@
+{
+  "framework": "nextjs",
+  "buildCommand": "next build",
+  "devCommand": "next dev",
+  "installCommand": "npm install",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXT_PUBLIC_SUPABASE_URL": "@infiniagents-supabase-url",
+    "NEXT_PUBLIC_SUPABASE_ANON_KEY": "@infiniagents-supabase-anon-key",
+    "SUPABASE_SERVICE_ROLE_KEY": "@infiniagents-supabase-service-role-key",
+    "STRIPE_SECRET_KEY": "@infiniagents-stripe-secret-key",
+    "STRIPE_WEBHOOK_SECRET": "@infiniagents-stripe-webhook-secret",
+    "NEXT_PUBLIC_STRIPE_PUBLISHABLE_KEY": "@infiniagents-stripe-publishable-key",
+    "STRIPE_STARTER_MONTHLY_PRICE_ID": "@infiniagents-stripe-starter-monthly",
+    "STRIPE_STARTER_ANNUAL_PRICE_ID": "@infiniagents-stripe-starter-annual",
+    "STRIPE_GROWTH_MONTHLY_PRICE_ID": "@infiniagents-stripe-growth-monthly",
+    "STRIPE_GROWTH_ANNUAL_PRICE_ID": "@infiniagents-stripe-growth-annual",
+    "STRIPE_ENTERPRISE_MONTHLY_PRICE_ID": "@infiniagents-stripe-enterprise-monthly",
+    "STRIPE_ENTERPRISE_ANNUAL_PRICE_ID": "@infiniagents-stripe-enterprise-annual",
+    "NEXT_PUBLIC_APP_URL": "@infiniagents-app-url"
+  },
+  "regions": ["iad1"],
+  "functions": {
+    "app/api/webhooks/stripe/route.ts": {
+      "maxDuration": 30
+    }
+  }
+}
